@@ -2342,5 +2342,29 @@
     "published": "Tue, 17 Nov 2026 12:00:00 +0000",
     "hash": null,
     "image": null
+  },
+  {
+    "title": "ALCF workshop connects computing, data, and agents for scientific workflows",
+    "link": "https://www.alcf.anl.gov/news/alcf-workshop-connects-computing-data-and-agents-scientific-workflows",
+    "source": "https://www.alcf.anl.gov/news/rss.xml",
+    "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+    "hash": null,
+    "image": null
+  },
+  {
+    "title": "South Pole Telescope releases clearest map ever of matter in the distant universe",
+    "link": "https://www.alcf.anl.gov/news/south-pole-telescope-releases-clearest-map-ever-matter-distant-universe",
+    "source": "https://www.alcf.anl.gov/news/rss.xml",
+    "published": "Tue, 24 Nov 2026 12:00:00 +0000",
+    "hash": null,
+    "image": null
+  },
+  {
+    "title": "Argonne puts the Genesis Mission to work in its first year",
+    "link": "https://www.alcf.anl.gov/news/argonne-puts-genesis-mission-work-its-first-year",
+    "source": "https://www.alcf.anl.gov/news/rss.xml",
+    "published": "Tue, 24 Nov 2026 12:00:00 +0000",
+    "hash": null,
+    "image": null
   }
 ]
